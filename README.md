@@ -185,7 +185,7 @@ $$
 x_{11} \end{bmatrix}
 $$
 
-So, the value of its determinant would be:
+Then, the value of its determinant would be:
 
 $$
 \det(\mathbf{X}) = \begin{vmatrix} x_{11} \end{vmatrix} = x_{11}
@@ -199,4 +199,12 @@ $$
 \mathbf{Y} = \begin{bmatrix}
 y_{11} & y_{12} \\
 y_{21} & y_{22} \end{bmatrix}
+$$
+
+Then, the value of its determinant would be given by the formula:
+
+$$
+\det(Y) = \begin{vmatrix}
+y_{11} & y_{12} \\
+y_{21} & y_{22} \end{vmatrix} = y_{11}\cdot y_{22} - y_{12}\cdot y_{21}
 $$
