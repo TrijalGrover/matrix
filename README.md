@@ -123,3 +123,5 @@ q_{11} & q_{12} \\
 q_{21} & q_{22} \\
 q_{31} & q_{32} \end{bmatrix}
 $$
+
+Then, the operation of matrix multiplication is represented in the following equation:
