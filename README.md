@@ -182,3 +182,5 @@ $$
 \mathbf{X} = \begin{bmatrix}
 x_{11} \end{bmatrix}
 $$
+
+So, the determinant $det(\mathbf{X}) = x_{11}$.
