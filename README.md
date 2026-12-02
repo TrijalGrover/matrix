@@ -235,6 +235,10 @@ $$
 
 Matrices can be created by calling `matrix()` in two different ways. Both methods require passing the dimensions of the matrix as an argument.
 
+`matrix()` takes two arguments. The first argument specifies the dimensions of the matrix, whereas the second argument (optional) specifies the elements to be inserted into that matrix.
+
+The expected format for the dimensions of the matrix is `"[integer]x[integer]"`, e.g., `"2x3"`. Its type is `str`.
+
 #### Method One
 
-`matrix()` takes two arguments, the first argument specifies the dimensions of the matrix whereas the second argument specifies the elements to be inserted into that matrix.
+If no second argument is passed, the program will prompt the user to enter their own values for each element.
