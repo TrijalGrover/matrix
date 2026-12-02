@@ -59,3 +59,22 @@ a_{21} + b_{21} & a_{22} + b_{22} & \cdots & a_{2j} + b_{2j} \\
 a_{i1} + b_{i1} & a_{i2} + b_{i2} & \cdots & a_{ij} + b_{ij}
 \end{bmatrix}
 $$
+
+$$
+\mathbf{A} - \mathbf{B} = \begin{bmatrix}
+a_{11} & a_{12} & \cdots & a_{1j} \\
+a_{21} & a_{22} & \cdots & a_{2j} \\
+\vdots & \vdots & \ddots & \vdots \\
+a_{i1} & a_{i2} & \cdots & a_{ij}
+\end{bmatrix} - \begin{bmatrix}
+b_{11} & b_{12} & \cdots & b_{1j} \\
+b_{21} & b_{22} & \cdots & b_{2j} \\
+\vdots & \vdots & \ddots & \vdots \\
+b_{i1} & b_{i2} & \cdots & b_{ij}
+\end{bmatrix} = \begin{bmatrix}
+a_{11} - b_{11} & a_{12} - b_{12} & \cdots & a_{1j} - b_{1j} \\
+a_{21} - b_{21} & a_{22} - b_{22} & \cdots & a_{2j} - b_{2j} \\
+\vdots & \vdots & \ddots & \vdots \\
+a_{i1} - b_{i1} & a_{i2} - b_{i2} & \cdots & a_{ij} - b_{ij}
+\end{bmatrix}
+$$
