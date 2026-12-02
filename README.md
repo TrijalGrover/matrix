@@ -19,7 +19,7 @@ This class supports the following operations:
 
 ## Mathematical Theory
 
-Two matrices of the equal dimension $i\times j$ will be represented by $\mathbf{A}$ and $\mathbf{B}$, as shown below:
+Two matrices of equal dimensions $i\times j$ are be represented by $\mathbf{A}$ and $\mathbf{B}$, as shown below:
 
 $$
 \mathbf{A} = \begin{bmatrix}
@@ -144,7 +144,7 @@ q_{21} & q_{22} \\
 q_{31} & q_{32} \end{bmatrix}
 $$
 
-The matrix multiplication operation is then represented by the following equation:
+The matrix multiplication operation is then represented by the following equations:
 
 $$
 \mathbf{PQ} = \begin{bmatrix}
