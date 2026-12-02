@@ -209,3 +209,15 @@ y_{11} & y_{12} \\
 y_{21} & y_{22} \end{vmatrix} = y_{11}y_{22} - y_{12}y_{21}
 $$
 
+#### Determinant of a $3\times 3$ Matrix
+
+Consider the $3\times 3$ matrix $\mathbf{Z}$. This can be represented as:
+
+$$
+\mathbf{Z} = \begin{bmatrix}
+z_{11} & z_{12} & z_{13} \\
+z_{21} & z_{22} & z_{13} \\
+z_{31} & z_{32} & z_{33} \end{bmatrix}
+$$
+
+The determinant of $\mathbf{Y}$ is given by:
