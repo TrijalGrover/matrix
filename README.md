@@ -216,7 +216,7 @@ Consider the $3\times 3$ matrix $\mathbf{Z}$. This can be represented as:
 $$
 \mathbf{Z} = \begin{bmatrix}
 z_{11} & z_{12} & z_{13} \\
-z_{21} & z_{22} & z_{13} \\
+z_{21} & z_{22} & z_{23} \\
 z_{31} & z_{32} & z_{33} \end{bmatrix}
 $$
 
@@ -225,6 +225,12 @@ The determinant of $\mathbf{Z}$ is given by:
 $$
 \det(\mathbf{Z}) = \begin{vmatrix}
 z_{11} & z_{12} & z_{13} \\
-z_{21} & z_{22} & z_{13} \\
+z_{21} & z_{22} & z_{23} \\
 z_{31} & z_{32} & z_{33} \end{vmatrix}
+
+=
+
+z_{11}\begin{vmatrix}
+z_{22} & z_{
+
 $$
