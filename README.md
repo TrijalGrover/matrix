@@ -19,11 +19,8 @@ This class supports the following operations:
 
 ## Mathematical Theory
 
-General matrices of the same dimension $i\times j$ will be represented by the matrices $\mathbf{A}$ and $\mathbf{A}$
+Two matrices of the same dimension $i\times j$ will be represented by the matrices $\mathbf{A}$ and $\mathbf{B}$, shown below:
 
-### Matrix Addition and Subtraction
-
-Two matrices of equal dimensions ($i\times j$), can be added or subtracted by combining their corresponding elements. Let these matrices be $\mathbf{A}$ and $\mathbf{A}$. Then, the operations can be represented as;
 
 $$
 \mathbf{A} = \begin{bmatrix}
@@ -40,3 +37,8 @@ b_{21} & b_{22} & \cdots & b_{2j} \\
 b_{i1} & b_{i2} & \cdots & b_{ij}
 \end{bmatrix}
 $$
+
+### Matrix Addition and Subtraction
+
+Two matrices of equal dimensions ($i\times j$), can be added or subtracted by combining their corresponding elements. Let these matrices be $\mathbf{A}$ and $\mathbf{B}$. Then, the operations can be represented as;
+
