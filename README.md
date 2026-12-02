@@ -125,3 +125,9 @@ q_{31} & q_{32} \end{bmatrix}
 $$
 
 Then, the operation of matrix multiplication is represented in the following equation:
+
+$$
+\mathbf{PQ} = \begin{bmatrix}
+p_{11}\cdot q_{11} & p_{12}\cdot q_{12} \\
+p_{21}\cdot q_{11} & p_{22}\cdot q_{12} \end{bmatrix}
+$$
