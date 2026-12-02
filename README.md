@@ -78,3 +78,6 @@ a_{21} - b_{21} & a_{22} - b_{22} & \cdots & a_{2j} - b_{2j} \\
 a_{i1} - b_{i1} & a_{i2} - b_{i2} & \cdots & a_{ij} - b_{ij}
 \end{bmatrix}
 $$
+
+> [!NOTE]
+> Matrix addition and subtraction are only possible for matrices of equal dimensions.
