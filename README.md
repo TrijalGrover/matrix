@@ -128,8 +128,8 @@ The matrix multiplication operation is then represented by the following equatio
 
 $$
 \mathbf{PQ} = \begin{bmatrix}
-p_{11}q_{11} + p_{12}q_{21} + p_{13}q_{31} & p_{12}q_{12} + p_{12}q_{22} + p_{13}q_{32} \\
-p_{21}q_{11} + p_{22}q_{21} + p_{23}b_{31} & p_{22}q_{12} + p_{22}q_{22} + p_{23}q_{32} \end{bmatrix}
+p_{11}q_{11} + p_{12}q_{21} + p_{13}q_{31} & p_{11}q_{12} + p_{12}q_{22} + p_{13}q_{32} \\
+p_{21}q_{11} + p_{22}q_{21} + p_{23}q_{31} & p_{21}q_{12} + p_{22}q_{22} + p_{23}q_{32} \end{bmatrix}
 $$
 
 $$
