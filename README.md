@@ -183,4 +183,4 @@ $$
 x_{11} \end{bmatrix}
 $$
 
-Its derminant, det($\mathbf{X}$) is equal to $x_{11}$, i.e, det($\mathbf{X}$ = x_{11}$).
+Its derminant, det($\mathbf{X}$) is equal to $x_{11}$, i.e, det($\mathbf{X} = x_{11}$).
