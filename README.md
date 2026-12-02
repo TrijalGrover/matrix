@@ -21,7 +21,7 @@ This class supports the following operations:
 
 ### Matrix Addition and Subtraction
 
-Two matrices of equal dimensions ($i\times j$), $\mathbf{A}$ and $\mathbf{B}$, can be added or subtracted by combining their corresponding elements. This is represented in the following equations:
+Two matrices of equal dimensions ($i\times j$), can be added or subtracted by combining their corresponding elements. Let these matrices be $\mathbf{A}$ and $\mathbf{A}$. Then, the equations can be represented as:
 
 $$
 \mathbf{A} = \begin{bmatrix}
