@@ -19,7 +19,7 @@ This class supports the following operations:
 
 ## Mathematical Theory
 
-Two matrices of the same dimension $i\times j$ will be represented by $\mathbf{A}$ and $\mathbf{B}$, as shown below:
+Two matrices of the equal dimension $i\times j$ will be represented by $\mathbf{A}$ and $\mathbf{B}$, as shown below:
 
 $$
 \mathbf{A} = \begin{bmatrix}
@@ -39,7 +39,7 @@ $$
 
 ### Matrix Addition and Subtraction
 
-Two matrices of equal dimensions ($i\times j$), can be added or subtracted by combining their corresponding elements. Let these matrices be $\mathbf{A}$ and $\mathbf{B}$. Then, the operations can be represented as:
+Two matrices of equal dimensions ($i\times j$) can be added or subtracted by combining their corresponding elements. Let these matrices be $\mathbf{A}$ and $\mathbf{B}$. Then, the operations can be represented as:
 
 $$
 \mathbf{A} + \mathbf{B} = \begin{bmatrix}
