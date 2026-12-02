@@ -353,3 +353,31 @@ print(B - A)
 | 3 -6 |
 | 0 -7 |
 ```
+
+---
+
+### Scalar Multiplication
+
+Matrices can be multiplied by a scalar by simply using the `*` operator in Python.
+
+#### Example
+
+```python
+from matrix import matrix
+
+A = matrix("2x2", {(1, 1): 2, (1, 2): 3, (2, 1): 1, (2, 2): 3})
+
+print(A * 2)
+print("----------")
+print(-3 * A) # scalars can be multiplied on either side of a matrix
+```
+
+#### Output
+
+```text
+| 4 6 |
+| 2 6 |
+----------
+| -6 -9 |
+| -3 -9 |
+```
