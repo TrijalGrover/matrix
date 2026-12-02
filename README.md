@@ -11,10 +11,10 @@ It also supports operations such as equality comparisons, matrix multiplication 
 
 This class supports the following operations:
 
+- Equality and inequality comparisons
 - Matrix addition and subtraction
 - Scalar multiplication
 - Matrix multiplication
-- Equality and inequality comparisons
 - Calculating the determinant of a matrix (up to matrices of dimensions 3x3)
 
 ## Mathematical Theory
@@ -36,6 +36,26 @@ b_{21} & b_{22} & \cdots & b_{2j} \\
 b_{i1} & b_{i2} & \cdots & b_{ij}
 \end{bmatrix}
 $$
+
+### Equality of Matrices
+
+Two matrices are said to be equal if they have the same dimensions and all of their corresponding elements are equal.
+
+Consider two matrices $\mathbf{P}$ and $\mathbf{Q}$ of dimensions $2\times 2$ both. They can be represented as:
+
+$$
+\mathbf{P} = \begin{bmatrix}
+p_{11} & p_{12} \\
+p_{21} & p_{22} \end{bmatrix}
+\qquad
+\mathbf{Q} = \begin{bmatrix}
+q_{11} & q_{12} \\
+q_{21} & q_{22} \end{bmatrix}
+$$
+
+If $p_{11} = q_{11}$, $p_{12} = q_{12}$, $p_{21} = q_{21}$ and $p_{22} = q_{22}$ then $\mathbf{P} = \mathbf{Q}$.
+
+---
 
 ### Matrix Addition and Subtraction
 
@@ -147,26 +167,6 @@ From this example, it's clear that matrix multiplication is not always commutati
 > For the matrices $\mathbf{X}$ and $\mathbf{Y}$ of dimensions $i\times j$ and $m\times n$ respectively, $\mathbf{XY}$ is only defined when $j = m$, and $\mathbf{YX}$ is only defined when $n = i$. <br>
 > It is possible for only $\mathbf{XY}$ to be defined, but not $\mathbf{YX}$. <br>
 > Matrix multiplication is not always commutative; it is possible that $\mathbf{XY} \neq \mathbf{YX}$.
-
----
-
-### Equality of Matrices
-
-Two matrices are said to be equal if they have the same dimensions and all of their corresponding elements are equal.
-
-Consider two matrices $\mathbf{P}$ and $\mathbf{Q}$ of dimensions $2\times 2$ both. They can be represented as:
-
-$$
-\mathbf{P} = \begin{bmatrix}
-p_{11} & p_{12} \\
-p_{21} & p_{22} \end{bmatrix}
-\qquad
-\mathbf{Q} = \begin{bmatrix}
-q_{11} & q_{12} \\
-q_{21} & q_{22} \end{bmatrix}
-$$
-
-If $p_{11} = q_{11}$, $p_{12} = q_{12}$, $p_{21} = q_{21}$ and $p_{22} = q_{22}$ then $\mathbf{P} = \mathbf{Q}$.
 
 ---
 
