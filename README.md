@@ -382,6 +382,8 @@ print(A * -3) # scalars can be multiplied on either side of a matrix
 | -3 -9 |
 ```
 
+---
+
 ### Matrix Multiplication
 
 Two matrices can be multiplied by simply using the `*` operator in Python. 
@@ -412,3 +414,37 @@ None
 > [!NOTE]
 > The number of columns in the first matrix must be equal to the number of rows in the second matrix. Otherwise, the program will print a warning and return `None`.
 > Matrix multiplication is not always commutative, as demonstrated above.
+
+---
+
+### Determinants
+
+The determinant of a matrix can be calculated by using the `det()` method.
+
+####  Example
+
+```python
+from matrix import matrix
+
+A = matrix("3x3", {(1, 1): 2, (1, 2): 3, (1, 3): 1, (2, 1): 4, (2, 2): 5, (2, 3): 2, (3, 1): 6, (3, 2): 1, (3, 3): 3})
+B = matrix("2x3", {(1, 1): 2, (1, 2): 3, (1, 3): 1, (2, 1): 4, (2, 2): 5, (2, 3): 2})
+C = matrix("4x4", {(1, 1): 2, (1, 2): 3, (1, 3): 1, (1, 4): 4, (2, 1): 5, (2, 2): 2, (2, 3): 6, (2, 4): 1, (3, 1): 3, (3, 2): 7, (3, 3): 2, (3, 4): 5, (4, 1): 1, (4, 2): 4, (4, 3): 3, (4, 4): 6})
+
+print(A.det())
+print(B.det())
+print(C.det())
+```
+
+#### Output
+
+```text
+0
+The determinant can only be determined for square matrices!
+None
+Determinant operations aren't supported for matrices with dimensions larger than (3 x 3)!
+None
+```
+
+> [!NOTE]
+> The `det()` method only supports matrices of dimensions up to $3\times 3$. If a larger matrix is used, the method will print a warning and return `None`.
+> If a non-square matrix is used, the method will print a warning and return `None`.
