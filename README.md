@@ -109,4 +109,4 @@ $$
 
 Two matrices can be multiplied if the number of columns in the first matrix is equal to the number of rows in the second matrix. The resulting matrix would have the same number of rows as the first matrix and the same number of columns as the second matrix.
 
-Each element of the resulting matrix is obtained by multiplying the corresponding elements of a row in the first matrix and a column in the second matrix, then adding them together. This is repeated for every following row and column.
+Each element of the resulting matrix is obtained by multiplying the corresponding elements of a row in the first matrix with a column in the second matrix, then adding them together. This is repeated for every following row and column.
