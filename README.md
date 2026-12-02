@@ -166,4 +166,4 @@ q_{11} & q_{12} \\
 q_{21} & q_{22} \end{bmatrix}
 $$
 
-If $p_{11} = q_{11}$, $p_{12} = q_{12}$, $p_{21} = q_{21}$ and $p_{22} = q_{22}$ then $\mathbf{P} = \mathbf{P}$.
+If $p_{11} = q_{11}$, $p_{12} = q_{12}$, $p_{21} = q_{21}$ and $p_{22} = q_{22}$ then $\mathbf{P} = \mathbf{Q}$.
