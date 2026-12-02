@@ -147,3 +147,21 @@ From this example, it's clear that matrix multiplication is not always commutati
 > For the matrices $\mathbf{X}$ and $\mathbf{Y}$ of dimensions $i\times j$ and $m\times n$ respectively, $\mathbf{XY}$ is only defined when $j = m$, and $\mathbf{YX}$ is only defined when $n = i$. <br>
 > It is possible for only $\mathbf{XY}$ to be defined, but not $\mathbf{YX}$. <br>
 > Matrix multiplication is not always commutative; it is possible that $\mathbf{XY} \neq \mathbf{YX}$.
+
+---
+
+### Equality of Matrices
+
+Two matrices are said to be equal if they have the same dimensions and all of their corresponding elements are equal.
+
+Consider two matrices $\mathbf{P}$ and $\mathbf{Q}$ of dimensions $2\times 2$ both. They can be represented as:
+
+$$
+\mathbf{P} = \begin{bmatrix}
+p_{11} & p_{12} \\
+p_{21} & p_{22} \end{bmatrix}
+\qquad
+\mathbf{Q} = \begin{bmatrix}
+q_{11} & q_{12} \\
+q_{21} & q_{22} \end{bmatrix}
+$$
