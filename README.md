@@ -172,7 +172,7 @@ If $p_{11} = q_{11}$, $p_{12} = q_{12}$, $p_{21} = q_{21}$ and $p_{22} = q_{22}$
 
 ### Determinants
 
-Determinants are only defined for square matrices, i.e, those matrices which have the same number of rows and columns.
+Determinants are only defined for square matrices, i.e., those matrices which have the same number of rows and columns.
 
 #### Determinant of a $1\times 1$ Matrix
 
