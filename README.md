@@ -23,9 +23,10 @@ This class supports the following operations:
 Two matrices, $\mathbf{A}$ and $\mathbf{B}$, can be added or subtracted by combining their corresponding elements. This is represented in the following equations:
 
 $$
-\mathbf{A}$ = \begin{bmatrix}
-a_{11} & a_{12} & \cdots & a_{1i} \\
-a_{21} & a_{22} & a_{2i} \\
-\vdots & \vdots & \vdots \\
-a_{j1} & a_{j2} & a_{ij} \end{bmatrix}
+\mathbf{A} = \begin{bmatrix}
+a_{11} & a_{12} & \cdots & a_{1n} \\
+a_{21} & a_{22} & \cdots & a_{2n} \\
+\vdots & \vdots & \ddots & \vdots \\
+a_{m1} & a_{m2} & \cdots & a_{mn}
+\end{bmatrix}
 $$
