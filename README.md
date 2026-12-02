@@ -141,9 +141,9 @@ q_{31}p_{11} + q_{32}p_{21} & q_{31}p_{12} + q_{32}p_{22} & q_{31}p_{13} + q_{32
 \qquad \text{(A } 3\times 3 \text{ matrix)}
 $$
 
-From this example, it's clear that matrix multiplication is not commutative, i.e., $\mathbf{PQ} \neq \mathbf{QP}$.
+From this example, it's clear that matrix multiplication is not always commutative, i.e., $\mathbf{PQ} \neq \mathbf{QP}$.
 
 > [!NOTE]
 > For the matrices $\mathbf{X}$ and $\mathbf{Y}$ of dimensions $i\times j$ and $m\times n$ respectively, $\mathbf{XY}$ is only defined when $j = m$, and $\mathbf{YX}$ is only defined when $n = i$. <br>
 > It is possible for only $\mathbf{XY}$ to be defined, but not $\mathbf{YX}$. <br>
-> Matrix multiplication is not commutative, i.e.,  $\mathbf{XY} \neq \mathbf{YX}$.
+> Matrix multiplication is not always commutative; it is possible that $\mathbf{XY} \neq \mathbf{YX}$.
