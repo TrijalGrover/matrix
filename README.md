@@ -220,4 +220,11 @@ z_{21} & z_{22} & z_{13} \\
 z_{31} & z_{32} & z_{33} \end{bmatrix}
 $$
 
-The determinant of $\mathbf{Y}$ is given by:
+The determinant of $\mathbf{Z}$ is given by:
+
+$$
+\det(\mathbf{Z}) = \begin{bmatrix}
+z_{11} & z_{12} & z_{13} \\
+z_{21} & z_{22} & z_{13} \\
+z_{31} & z_{32} & z_{33} \end{bmatrix}
+$$
