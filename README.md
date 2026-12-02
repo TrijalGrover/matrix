@@ -239,6 +239,27 @@ Matrices can be created by calling `matrix()` in two different ways. Both method
 
 The expected format for the dimensions of the matrix is `"[integer]x[integer]"`, e.g., `"2x3"`. Its type is `str`.
 
-#### Method One
+**Method One**
 
 If no second argument is passed, the program will prompt the user to enter their own values for each element.
+
+#### Example
+
+```python
+from matrix import matrix
+
+A = matrix("2x2")
+
+print(A)
+```
+
+#### Output
+
+```text
+Enter matrix value for position (1, 1): 2
+Enter matrix value for position (1, 2): 3
+Enter matrix value for position (2, 1): 4
+Enter matrix value for position (2, 2): 5
+| 2 3 |
+| 4 5 |
+```
