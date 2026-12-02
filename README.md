@@ -145,3 +145,4 @@ From this example, it's clear that matrix multiplication is not commutative, i.e
 
 > [!NOTE]
 > For the matrices $\mathbf{X}$ and $\mathbf{Y}$ of dimensions $i\times j$ and $m\times n$ respectively, $\mathbf{XY}$ is only defined when $j = m$, and $\mathbf{YX}$ is only defined when $n = i$.
+> It is possible for only $\mathbf{XY}$ to be defined, but not $\mathbf{YX}$.
