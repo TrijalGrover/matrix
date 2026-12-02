@@ -288,4 +288,32 @@ print(A)
 ```
 
 > [!NOTE]
-> When creating matrices, its dimensions must be positive integers greater than 0. Otherwise, the program will terminate.
+> When creating a matrix, its dimensions must be positive integers greater than 0. Otherwise, the program will terminate.
+
+### Performing Equality Operations
+
+Matrices can be compared for equality by simply using the `==` and `!=` operators in Python.
+
+#### Example
+
+```python
+from matrix import matrix
+
+A = matrix("2x2", {(1, 1): 2, (1, 2): 3, (2, 1): 4, (2, 2): 5})
+B = matrix("2x2", {(1, 1): 2, (1, 2): 3, (2, 1): 4, (2, 2): 5})
+C = matrix("2x2", {(1, 1): 5, (1, 2): -3, (2, 1): 4.5, (2, 2): -2})
+
+print(A == B)
+print(B == C)
+print(A != B)
+print(B != C)
+```
+
+#### Output
+
+```text
+True
+False
+False
+True
+```
