@@ -102,3 +102,11 @@ k\cdot a_{21} & k\cdot a_{22} & \cdots & k\cdot a_{2j} \\
 k\cdot a_{i1} & k\cdot a_{i2} & \cdots & k\cdot a_{ij}
 \end{bmatrix}
 $$
+
+---
+
+### Matrix Multiplication
+
+Two matrices can be multiplied if the number of columns in the first matrix equals the number of rows in the second matrix. The resulting matrix would have the same number of rows as the first matrix and the same number of columns as the second matrix.
+
+Each element of the resulting matrix is obtained by multiplying the corresponding elements of a row in the first matrix and a column in the second matrix, then adding them together. This is repeated for every following row and column.
