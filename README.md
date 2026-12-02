@@ -39,7 +39,7 @@ $$
 
 ### Matrix Addition and Subtraction
 
-Two matrices of equal dimensions ($i\times j$) can be added or subtracted by combining their corresponding elements. Let these matrices be $\mathbf{A}$ and $\mathbf{B}$. Then, the operations can be represented as:
+Two matrices of equal dimensions ($i\times j$) can be added or subtracted by combining their corresponding elements. Let these matrices be $\mathbf{A}$ and $\mathbf{B}$. Then, these operations are represented by the following equations:
 
 $$
 \mathbf{A} + \mathbf{B} = \begin{bmatrix}
@@ -81,3 +81,9 @@ $$
 
 > [!NOTE]
 > Matrix addition and subtraction are only possible for matrices of equal dimensions.
+
+---
+
+### Scalar Multiplication
+
+A matrix $\mathbf{A}$ can be multiplied by some scalar $k$ to obtain a new matrix whose elements are each multiplied by $k$. This operation is represented in the following equation:
