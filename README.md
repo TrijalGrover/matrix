@@ -290,6 +290,8 @@ print(A)
 > [!NOTE]
 > When creating a matrix, its dimensions must be positive integers greater than 0. Otherwise, the program will terminate.
 
+---
+
 ### Performing Equality Operations
 
 Matrices can be compared for equality by simply using the `==` and `!=` operators in Python.
@@ -317,3 +319,10 @@ False
 False
 True
 ```
+
+---
+
+### Adding and Subtracting Matrices
+
+Matrices can be added and subtracted by simply using the `+` and `-` operators in Python.
+
