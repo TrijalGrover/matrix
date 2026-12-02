@@ -19,6 +19,8 @@ This class supports the following operations:
 
 ## Mathematical Theory
 
+General matrices of the same dimension $i\times j$ will be represented by the matrices $\mathbf{A}$ and $\mathbf{A}$
+
 ### Matrix Addition and Subtraction
 
 Two matrices of equal dimensions ($i\times j$), can be added or subtracted by combining their corresponding elements. Let these matrices be $\mathbf{A}$ and $\mathbf{A}$. Then, the operations can be represented as;
