@@ -183,4 +183,4 @@ $$
 x_{11} \end{bmatrix}
 $$
 
-So, the value of its determinant, det($\mathbf{X}$) would be equal to $x_{11}$.
+So, the value of its determinant, det($\mathbf{X}$), would be equal to $x_{11}$.
