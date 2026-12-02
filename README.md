@@ -228,3 +228,13 @@ z_{11} & z_{12} & z_{13} \\
 z_{21} & z_{22} & z_{23} \\
 z_{31} & z_{32} & z_{33} \end{vmatrix} = z_{11}(z_{22}z_{33} - z_{23}z_{32}) - z_{12}(z_{21}z_{33} - z_{23}z_{31}) + z_{13}(z_{21}z_{32} - z_{22}z_{31})
 $$
+
+## Usage
+
+### Creating Matrices
+
+Matrices can be created by calling `matrix()` in two different ways. Both methods require passing the dimensions of the matrix as an argument.
+
+#### Method One
+
+`matrix()` takes two arguments, the first argument specifies the dimensions of the matrix whereas the second argument specifies the elements to be inserted into that matrix.
