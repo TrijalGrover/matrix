@@ -204,7 +204,7 @@ $$
 Then, the value of its determinant would be given by the formula:
 
 $$
-\det(Y) = \begin{vmatrix}
+\det(mathbf{Y}) = \begin{vmatrix}
 y_{11} & y_{12} \\
 y_{21} & y_{22} \end{vmatrix} = y_{11}y_{22} - y_{12}y_{21}
 $$
