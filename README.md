@@ -141,4 +141,4 @@ q_{31}p_{11} + q_{32}p_{21} & q_{31}p_{12} + q_{32}p_{22} & q_{31}p_{13} + q_{32
 \qquad \text{(A } 3\times 3 \text{ matrix)}
 $$
 
-From this example, it's clear that $\mathbf{PQ} \neq \mathbf{QP}$.
+From this example, it's clear that matrix multiplication is not commutative, i.e. $\mathbf{PQ} \neq \mathbf{QP}$.
