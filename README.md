@@ -178,7 +178,7 @@ Determinants are only defined for square matrices, i.e., matrices that have the 
 
 The determinant of a $1\times 1$ matrix is equal to its single element.
 
-Consider the matrix $\mathbf{X}$. This can be represented as:
+Consider the $1\times 1$ matrix $\mathbf{X}$. This can be represented as:
 
 $$
 \mathbf{X} = \begin{bmatrix}
@@ -192,3 +192,11 @@ $$
 $$
 
 #### Determinant of a $2\times 2$ Matrix
+
+Consider the $2\times 2$ matrix $\mathbf{Y}$. This can be represented as:
+
+$$
+\mathbf{Y} = \begin{bmatrix}
+y_{11} & y_{12} \\
+y_{21} & y_{22} \end{bmatrix}
+$$
