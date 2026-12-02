@@ -94,5 +94,11 @@ a_{11} & a_{12} & \cdots & a_{1j} \\
 a_{21} & a_{22} & \cdots & a_{2j} \\
 \vdots & \vdots & \ddots & \vdots \\
 a_{i1} & a_{i2} & \cdots & a_{ij}
+\end{bmatrix} = 
+\begin{bmatrix}
+k\cdot a_{11} & k\cdot a_{12} & \cdots & k\cdot a_{1j} \\
+k\cdot a_{21} & k\cdot a_{22} & \cdots & k\cdot a_{2j} \\
+\vdots & \vdots & \ddots & \vdots \\
+k\cdot a_{i1} & k\cdot a_{i2} & \cdots & k\cdot a_{ij}
 \end{bmatrix}
 $$
