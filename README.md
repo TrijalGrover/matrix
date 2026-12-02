@@ -185,7 +185,7 @@ $$
 x_{11} \end{bmatrix}
 $$
 
-Then, the value of its determinant would be:
+The determinant of $\mathbf{X}$ is:
 
 $$
 \det(\mathbf{X}) = \begin{vmatrix} x_{11} \end{vmatrix} = x_{11}
