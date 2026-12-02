@@ -42,7 +42,7 @@ $$
 Two matrices of equal dimensions ($i\times j$), can be added or subtracted by combining their corresponding elements. Let these matrices be $\mathbf{A}$ and $\mathbf{B}$. Then, the operations can be represented as:
 
 $$
-\mathbf{A} + \mathbf{A} = \mathbf{A} = \begin{bmatrix}
+\mathbf{A} + \mathbf{B} = \begin{bmatrix}
 a_{11} & a_{12} & \cdots & a_{1j} \\
 a_{21} & a_{22} & \cdots & a_{2j} \\
 \vdots & \vdots & \ddots & \vdots \\
