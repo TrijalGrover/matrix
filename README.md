@@ -201,7 +201,7 @@ y_{11} & y_{12} \\
 y_{21} & y_{22} \end{bmatrix}
 $$
 
-The determinant of \mathbf{Y} is given by:
+The determinant of $\mathbf{Y}$ is given by:
 
 $$
 \det(\mathbf{Y}) = \begin{vmatrix}
