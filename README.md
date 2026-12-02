@@ -183,4 +183,8 @@ $$
 x_{11} \end{bmatrix}
 $$
 
-So, the value of its determinant, det($\mathbf{X}$), would be equal to $x_{11}$.
+So, the value of its determinant would be:
+$$
+\det(\mathbf{X}) = \begin{vmatrix} x_{11} \end{vmatrix} = x_{11}
+$$
+
