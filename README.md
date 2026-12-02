@@ -111,7 +111,7 @@ Two matrices can be multiplied if the number of columns in the first matrix is e
 
 Each element of the resulting matrix is obtained by multiplying the corresponding elements of a row and column from the two matrices, then adding the products together. This is repeated for every combination of rows and columns.
 
-Consider two matrices $\mathbf{P}$ and $\mathbf{Q}$ of dimensions $2\times 3$ and $3\times 2$ respectively. They can represented as:
+Consider two matrices $\mathbf{P}$ and $\mathbf{Q}$ of dimensions $2\times 3$ and $3\times 2$ respectively. They can be represented as:
 
 $$
 \mathbf{P} = \begin{bmatrix}
@@ -124,7 +124,7 @@ q_{21} & q_{22} \\
 q_{31} & q_{32} \end{bmatrix}
 $$
 
-Then, the operation of matrix multiplication is represented in the following equation:
+The matrix multiplication operation is then represented by the following equation:
 
 $$
 \mathbf{PQ} = \begin{bmatrix}
