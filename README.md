@@ -19,7 +19,7 @@ This class supports the following operations:
 
 ## Mathematical Theory
 
-Two matrices of equal dimensions $i\times j$ are be represented by $\mathbf{A}$ and $\mathbf{B}$, as shown below:
+Two matrices of equal dimensions $i\times j$ are represented by $\mathbf{A}$ and $\mathbf{B}$, as shown below:
 
 $$
 \mathbf{A} = \begin{bmatrix}
