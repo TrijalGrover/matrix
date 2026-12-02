@@ -15,7 +15,7 @@ This class supports the following operations:
 - Matrix addition and subtraction
 - Scalar multiplication
 - Matrix multiplication
-- Calculating the determinant of a matrix (up to matrices of dimensions 3x3)
+- Calculating the determinant of square matrices up to $3\times 3$
 
 ## Mathematical Theory
 
