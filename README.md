@@ -86,4 +86,13 @@ $$
 
 ### Scalar Multiplication
 
-A matrix $\mathbf{A}$ can be multiplied by some scalar $k$ to obtain a new matrix whose elements are each multiplied by $k$. This operation is represented in the following equation:
+A matrix $\mathbf{A}$ can be multiplied by some scalar $k$, resulting in a new matrix whose elements are each multiplied by $k$. This operation is represented in the following equation:
+
+$$
+k\mathbf{A} = k\begin{bmatrix}
+a_{11} & a_{12} & \cdots & a_{1j} \\
+a_{21} & a_{22} & \cdots & a_{2j} \\
+\vdots & \vdots & \ddots & \vdots \\
+a_{i1} & a_{i2} & \cdots & a_{ij}
+\end{bmatrix}
+$$
