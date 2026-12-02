@@ -268,4 +268,4 @@ Enter matrix value for position (2, 2): 5
 
 If a second argument is passed, the program will automatically assign the provided values to the elements of the matrix.
 
-The expected format for this argument is `{(i, j): integer}`, e.g., `{(1, 1): 2, (1, 2): 3}`. Its type is `dict`. `i` and `j` must be positive integers greater than 0.
+The expected format for this argument is `{(i, j): integer}`, e.g., `{(1, 1): 2, (1, 2): 3}`. Its type is `dict`. `i` and `j` respectively represent the row and columns to which the values are assigned. They must be positive integers greater than 0.
