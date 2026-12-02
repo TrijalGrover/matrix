@@ -367,9 +367,9 @@ from matrix import matrix
 
 A = matrix("2x2", {(1, 1): 2, (1, 2): 3, (2, 1): 1, (2, 2): 3})
 
-print(A * 2)
+print(2 * A)
 print("----------")
-print(-3 * A) # scalars can be multiplied on either side of a matrix
+print(A * -3) # scalars can be multiplied on either side of a matrix
 ```
 
 #### Output
@@ -381,3 +381,34 @@ print(-3 * A) # scalars can be multiplied on either side of a matrix
 | -6 -9 |
 | -3 -9 |
 ```
+
+### Matrix Multiplication
+
+Two matrices can be multiplied by simply using the `*` operator in Python. 
+
+#### Example
+
+```python
+from matrix import matrix
+
+A = matrix("2x3", {(1, 1): 2, (1, 2): 3, (1, 3): 1, (2, 1): 4, (2, 2): 5, (2, 3): 2})
+B = matrix("3x4", {(1, 1): 5, (1, 2): -3, (1, 3): 2, (1, 4): 1, (2, 1): 4, (2, 2): -2, (2, 3): 6, (2, 4): 3, (3, 1): 3, (3, 2): 6, (3, 3): 1, (3, 4): -4})
+
+print(A * B)
+print("----------")
+print(B * A)
+```
+
+#### Output
+
+```text
+| 25 -6 23 7 |
+| 46 -10 40 11 |
+----------
+Matrix multiplication is not possible on these matrices!
+None
+```
+
+> [!NOTE]
+> The number of columns in the first matrix must be equal to the number of rows in the second matrix. Otherwise, the program will print a warning and return `None`.
+> Matrix multiplication is not always commutative, as demonstrated above.
