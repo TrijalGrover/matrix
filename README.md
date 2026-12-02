@@ -288,5 +288,4 @@ print(A)
 ```
 
 > [!NOTE]
-> When creating matrices, its dimensions must be positive integers greater than 0. Otherwise, the program will terminate. <br>
-> When using method two, the row and column indices must correspond to valid positions within the specified dimensions of the matrix.
+> When creating matrices, its dimensions must be positive integers greater than 0. Otherwise, the program will terminate.
