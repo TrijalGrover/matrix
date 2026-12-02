@@ -1,2 +1,31 @@
-# matrix
+# Matrix Class
 A python program that uses object-oriented programming to implement a matrix class
+
+## Overview
+
+This project implements a matrix class in Python using object-oriented programming. It supports operations for basic matrix arithmetic such as addition, subtraction and scalar multiplication.
+
+It also supports operations such as matrix multiplication and finding the determinant of a matrix.
+
+## Features
+
+This class supports the following operations:
+
+- Matrix addition and subtraction
+- Scalar multiplication
+- Matrix multiplication
+- Calculating the determinant of a matrix (up to matrices of dimensions 3x3)
+
+## Mathematical Theory
+
+### Matrix Addition and Subtraction
+
+Two matrices, $\mathbf{A}$ and $\mathbf{B}$, can be added or subtracted by combining their corresponding elements. This is represented in the following equations:
+
+$$
+\mathbf{A}$ = \begin{bmatrix}
+a_{11} & a_{12} & \cdots & a_{1i} \\
+a_{21} & a_{22} & a_{2i} \\
+\vdots & \vdots & \vdots \\
+a_{j1} & a_{j2} & a_{ij} \end{bmatrix}
+$$
