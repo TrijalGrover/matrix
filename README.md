@@ -174,4 +174,11 @@ If $p_{11} = q_{11}$, $p_{12} = q_{12}$, $p_{21} = q_{21}$ and $p_{22} = q_{22}$
 
 #### Determinant of a $1\times 1$ Matrix
 
-The determinant of a $1\times 1$ matrix is equal to the sole element in it.
+The determinant of a $1\times 1$ matrix is equal to its single element.
+
+Consider the matrix $\mathbf{X}$. This can be represented as:
+
+$$
+\mathbf{X} = \begin{bmatrix}
+x_{11} \end{bmatrix}
+$$
