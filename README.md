@@ -25,18 +25,18 @@ Two matrices of equal dimensions, $\mathbf{A}$ and $\mathbf{B}$, can be added or
 
 $$
 \mathbf{A} = \begin{bmatrix}
-a_{11} & a_{12} & \cdots & a_{1n} \\
-a_{21} & a_{22} & \cdots & a_{2n} \\
+a_{11} & a_{12} & \cdots & a_{1j} \\
+a_{21} & a_{22} & \cdots & a_{2j} \\
 \vdots & \vdots & \ddots & \vdots \\
-a_{m1} & a_{m2} & \cdots & a_{mn}
+a_{i1} & a_{i2} & \cdots & a_{ij}
 \end{bmatrix}
 $$
 
 $$
 \mathbf{B} = \begin{bmatrix}
-b_{11} & b_{12} & \cdots & b_{1n} \\
-b_{21} & b_{22} & \cdots & b_{2n} \\
+b_{11} & b_{12} & \cdots & b_{1j} \\
+b_{21} & b_{22} & \cdots & b_{2j} \\
 \vdots & \vdots & \ddots & \vdots \\
-b_{m1} & b_{m2} & \cdots & b_{mn}
+b_{i1} & b_{i2} & \cdots & b_{ij}
 \end{bmatrix}
 $$
