@@ -326,3 +326,30 @@ True
 
 Matrices can be added and subtracted by simply using the `+` and `-` operators in Python.
 
+#### Example
+
+```python
+from matrix import matrix
+
+A = matrix("2x2", {(1, 1): 2, (1, 2): 3, (2, 1): 4, (2, 2): 5})
+B = matrix("2x2", {(1, 1): 5, (1, 2): -3, (2, 1): 4, (2, 2): -2})
+
+print(A + B)
+print("----------")
+print(A - B)
+print("----------")
+print(B - A)
+```
+
+#### Output
+
+```text
+| 7 0 |
+| 8 3 |
+----------
+| -3 6 |
+| 0 7 |
+----------
+| 3 -6 |
+| 0 -7 |
+```
